@@ -2,4 +2,4 @@ Welcome to the psClimaCell wiki!
 
 # Daily Forecast Tab #
 
-[[/images/daily_forecast.png|Daily Forecast Data Page]]
+[[![Daily 15-day forecast data tab](/images/daily_forecast.png)]]
