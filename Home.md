@@ -2,7 +2,7 @@ Welcome to the psClimaCell wiki!
 
 # Daily Forecast Tab #
 
-![15-day Daily Forecast tab](https://github.com/dmaidon/psClimaCell/blob/master/ClimaCell/Wiki_Images/daily_forecast.png)
+![15-day Daily Forecast tab](https://github.com/dmaidon/psClimaCell/blob/master/ClimaCell/Wiki_Images/main_screen_v4.png)
 
 # Main Settings Tab #
 
