@@ -14,7 +14,7 @@ Welcome to the psClimaCell wiki!
 
 # Settings Tab 1 #
 
-![Settings tab 1](https://github.com/dmaidon/psClimaCell/blob/master/ClimaCell/Wiki_Images/options_1_v4.png)
+![Settings tab 1](https://github.com/dmaidon/psClimaCell/blob/master/ClimaCell/Wiki_Images/options_1_v14.png)
 
 # Settings Tab 2 #
 
